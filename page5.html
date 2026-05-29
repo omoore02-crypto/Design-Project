@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>FORMS</title>
+        <link rel="stylesheet" href="page5.css">
+    </head>
+    <body>
+      <header>
+        <h1 class="header">FORMS</h1>
+      </header> 
+      <img src="air-cadets.WEBP" width="100px" height="100px" id="logo1"> 
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="page1.html">TRAINING</a></li>
+                <li><a href="page2.html">UNIFORMS</a></li>
+                <li><a href="page3.html">ACTVITIES</a></li>
+                <li><a href="page4.html">TABLES</a></li>
+                <li><a href="page5.html">FORM</a></li>
+            </ul>
+        </nav>
+        <div class="form">
+        <form>
+            <label for="username">Enter Your Username</label>
+            <input type="text" id="username" name="username" required>
+            <br><br>
+            <label for="email">Enter Your Email:</label>
+            <input type="eamil" name="email" id="email">
+            <br><br>
+            <label for="password">Enter Your Password</label>
+            <input type="password" name="password" id="password">
+            <br><br>
+            <p>Select Your Age Category</p>
+            <input type="radio" name="age" valye="0-10" id="optional">
+            <label for="optional">0-10</label>
+            <input type="radio" name="age" valye="11-20" id="optional">
+            <label for="optional">11-20</label>
+            <input type="radio" name="age" valye="21 and above" id="optional">
+            <label for="optional">21 and above</label>
+            <br>
+            <p>Any Quesions?</p>
+            <label for="question">Security Question</label>
+            <select name="text" name="answer" id="answer">
+        <br><br>
+        <label for="answer">Question:</label>
+        <input type="text" name="answer" id="answer">
+        </select>
+        <br><br>
+        <label for="bio">Enter Your Bio Here</label>
+        <textarea name="bio" id="bio" cols="30" rows="10">Enter Your Bio</textarea>
+        <br><br>
+        <label for="myfile">Upolad a Picture</label>
+        <input type="file" name="myfile" id="myfile">
+        <br><br>
+        <label for="cc">Eter Your Credit Card Info:</label>
+        <input type="text" name="cc" min="16" max="16" patterns="[0-9]">
+        <br><br>
+        <input type="submit" name="submit" id="submit">
+        <input type="reset" name="reset" id="reset">
+        </form>
+    </div>
+    </body>
+</html>
